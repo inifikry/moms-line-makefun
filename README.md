@@ -1,6 +1,6 @@
-[![make.fun](https://img.shields.io/badge/make.fun-u--jackxyz72--your--mom--s--most--repeated--line--a870f5c7-blue)](https://make.fun/c/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
-[![rank](https://img.shields.io/badge/rank-not%20yet%20ranked-lightgrey)](https://make.fun/c/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
-[![reward](https://img.shields.io/badge/reward-%242-moms--line--makefun-blue)](https://github.com/inifikry/moms-line-makefun)
+[![make.fun · u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
+[![make.fun · rank](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/inifikry/moms-line-makefun/rank.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
+[![make.fun · reward](https://make.fun/badge/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7/inifikry/moms-line-makefun/reward.svg)](https://make.fun/bounty/u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7?utm_source=github&utm_medium=readme&utm_campaign=u-jackxyz72-your-mom-s-most-repeated-line-a870f5c7)
 # Your Mom's Most Repeated Line
 
 Entry untuk bounty make.fun "Your Mom's Most Repeated Line".
